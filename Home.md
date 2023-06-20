@@ -15,7 +15,7 @@
 - Were there any tools that you used improve your workflow?
 - Is there something you would have done differently if you were to do it over
   again?
-           --Ask more questions as to how parts of the project were intended to work
+--Ask more questions as to how parts of the project were intended to work
 - Is there something you would like to have done but didn't have the time to do? How would you have approached that feature or task?
 - Was there a moment that you wanted to give up, but you pushed through? How did
   you keep yourself going?
